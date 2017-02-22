@@ -1,0 +1,1 @@
+* [Using Vagrant for Rail Development](https://gorails.com/guides/using-vagrant-for-rails-development)
